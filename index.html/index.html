@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>DesignSpark</title>
+</head>
+<body>
+<header>
+  <div class="logo">✦ DesignSpark</div>
+  <div class="actions">
+    <button id="undoBtn" title="ย้อนกลับ">↶</button>
+    <button id="redoBtn" title="ทำซ้ำ">↷</button>
+    <button id="newBtn">+ งานใหม่</button>
+  </div>
+</header>
+
+<main>
+  <aside class="sidebar">
+    <button class="tool active" data-tool="select">↖<span>เลือก</span></button>
+    <button class="tool" data-tool="text">T<span>ข้อความ</span></button>
+    <button class="tool" data-tool="shape">◆<span>รูปทรง</span></button>
+    <button class="tool" data-tool="image">▧<span>รูปภาพ</span></button>
+    <button class="tool" data-tool="background">◐<span>พื้นหลัง</span></button>
+  </aside>
+
+  <section class="workspace">
+    <div class="topbar">
+      <input id="titleInput" value="งานออกแบบของฉัน" aria-label="ชื่องาน">
+      <div class="zoom"><button id="zoomOut">−</button><span id="zoomLabel">100%</span><button id="zoomIn">+</button></div>
+    </div>
+    <div class="canvas-area">
+      <div id="canvas" class="canvas">
+        <div id="welcomeText" class="welcome">เริ่มออกแบบได้เลย ✨<br><small>เลือกเครื่องมือด้านซ้ายเพื่อเพิ่มองค์ประกอบ</small></div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="panel" id="panel">
+    <h2>Design Studio</h2>
+    <p class="hint">เลือกเครื่องมือเพื่อเริ่มสร้างงาน</p>
+    <div id="panelContent"></div>
+    <hr>
+    <button id="downloadBtn" class="primary">⬇ ดาวน์โหลดเป็น PNG</button>
+    <button id="saveBtn" class="secondary">💾 บันทึกงาน</button>
+  </aside>
+</main>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
